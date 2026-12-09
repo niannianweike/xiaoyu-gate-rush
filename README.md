@@ -1,6 +1,8 @@
 # 小鱼极速冲刺
 
-竖屏跑酷、英语词汇与口算练习。[官网在线版](https://niannianweike.top/tools/xiaoyu-gate-rush/)
+**[官网试玩](https://niannianweike.top/tools/xiaoyu-gate-rush/)**
+
+竖屏跑酷、英语词汇与口算练习。
 
 ## 本地运行
 
